@@ -15,7 +15,7 @@
 | :--- | :--- |
 | Ctrl+Z | toggle block/status bar visibility |
 
-### zsh
+## zsh
 
 | hotkey | action |
 | :--- | :--- |
