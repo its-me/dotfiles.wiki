@@ -1,5 +1,3 @@
-# hotkeys
-
 ## niri
 
 | hotkey | action |
