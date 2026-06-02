@@ -20,3 +20,7 @@
 | hotkey | action |
 | :--- | :--- |
 | Ctrl+R | run hstr |
+
+---
+
+https://www.chezmoi.io/reference/source-state-attributes/
