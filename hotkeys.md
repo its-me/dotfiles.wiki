@@ -1,4 +1,4 @@
-## niri
+# niri
 
 | hotkey | action |
 | :--- | :--- |
@@ -7,13 +7,13 @@
 | Mod+[ | move window to column on left |
 | Mod+] | move window to column on right |
 
-## yazi
+# yazi
 
 | hotkey | action |
 | :--- | :--- |
 | Ctrl+Z | toggle block/status bar visibility |
 
-## zsh
+# zsh
 
 | hotkey | action |
 | :--- | :--- |
